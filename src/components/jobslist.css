@@ -1,0 +1,32 @@
+.container {
+    padding: 10px;
+    text-align: center;
+    background-color: rgb(49, 158, 158);
+    max-width: 1000px;
+    margin: 20px;
+}
+
+.header {
+    margin-bottom: 20px;
+}
+
+.headerRow {
+    padding: 5px;
+    border: 1px solid #fbeaea;
+}
+
+.th {
+    padding: 10px;
+    border: 1px solid #e2dfdf;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.searchInput {
+    width: 250px;
+    padding: 5px;
+    border: 1px solid #e2dfdf;
+    border-radius: 2px;
+}
